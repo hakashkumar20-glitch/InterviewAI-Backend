@@ -1,0 +1,23 @@
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# ── Environment / Secrets ──────────────────────────────────────────
+.env                    # ← API key hidden here — NEVER commit this!
+
+# ── Data files (optional to exclude) ──────────────────────────────
+users.json              # user accounts
+history.json            # interview history
+data/                   # uploaded PDFs
+faiss_index/            # FAISS vector store
+
+# ── IDE ────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
